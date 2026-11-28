@@ -47,6 +47,7 @@ from admin.admin import (
     show_manage_users,
     show_all_predictions,
 )
+from zoneinfo import ZoneInfo
 
 def only_digits(key):
     value = st.session_state.get(key, "")
@@ -101,7 +102,7 @@ if 'history' not in st.session_state:
 
 def log_prediction(condition, result, risk, inputs=None, patient_id=None):
     inputs = inputs or {}
-    timestamp = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
+    timestamp = datetime.now(ZoneInfo("Asia/Kolkata")).strftime('%Y-%m-%d %H:%M:%S')
 
     patient_details = st.session_state.get("patient_details", {})
 
