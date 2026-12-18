@@ -89,7 +89,9 @@ if not st.session_state.logged_in:
 working_dir = os.path.dirname(os.path.abspath(__file__))
 
 diabetes_model = joblib.load(f'{working_dir}/saved_models/diabetes_model_weighted.sav')
-heart_disease_model = pickle.load(open(f'{working_dir}/saved_models/heart_disease_model.sav', 'rb'))
+heart_disease_model = joblib.load(
+    f'{working_dir}/model_training/random_forest_heart_tuned.joblib'
+)
 parkinsons_model = pickle.load(open(f'{working_dir}/saved_models/parkinsons_model_candidate.sav', 'rb'))
 # ---------------------------------------------------------------------
 # session state: keeps a running log of predictions for the Dashboard
