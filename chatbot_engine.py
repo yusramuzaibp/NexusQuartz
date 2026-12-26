@@ -81,7 +81,94 @@ knowledge_base = [
     {
         "question": "Can this chatbot diagnose diseases?",
         "answer": "No. This chatbot provides general healthcare information only. It cannot diagnose diseases or replace advice from a qualified healthcare professional."
-    }
+    },
+
+    # ==========================================
+    # TREATMENT AND MANAGEMENT
+    # ==========================================
+
+    # DIABETES TREATMENT
+
+    {
+        "question": "How is diabetes treated?",
+        "answer": "Diabetes treatment depends on its type and the individual's health. It may include lifestyle changes, regular blood glucose monitoring, prescribed medicines or insulin. A doctor should determine the appropriate treatment."
+    },
+    {
+        "question": "Can diabetes be controlled without medication?",
+        "answer": "Some people with Type 2 diabetes may manage their blood glucose through nutrition, physical activity and weight management, especially in early stages. However, medication may still be necessary. Never stop prescribed treatment without medical advice."
+    },
+    {
+        "question": "What medicines are used to treat diabetes?",
+        "answer": "Diabetes medicines may include metformin and other glucose-lowering medications. Insulin is essential for Type 1 diabetes and may also be prescribed for some people with Type 2 diabetes. The choice depends on individual medical needs."
+    },
+    {
+        "question": "When is insulin required for diabetes?",
+        "answer": "Insulin is essential for people with Type 1 diabetes. It may also be required for people with Type 2 diabetes when other treatments are insufficient or during certain medical situations. A healthcare professional determines the need."
+    },
+    {
+        "question": "Can diet and exercise help control diabetes?",
+        "answer": "Yes. A balanced diet, regular physical activity and maintaining a healthy weight can help manage blood glucose levels. These measures complement medical treatment and do not replace prescribed medication when needed."
+    },
+    {
+        "question": "How often should a person with diabetes check blood sugar?",
+        "answer": "Blood glucose monitoring frequency depends on the diabetes type, treatment plan and individual health. Some people need daily checks, while others may follow a different schedule recommended by their doctor."
+    },
+
+    # HEART DISEASE TREATMENT
+
+    {
+        "question": "How is heart disease treated?",
+        "answer": "Treatment depends on the specific heart condition and its severity. It may involve prescribed medication, lifestyle changes, cardiac rehabilitation, medical procedures or surgery. A cardiologist should recommend an appropriate treatment plan."
+    },
+    {
+        "question": "What treatments are available for heart disease?",
+        "answer": "Heart disease treatments may include medicines to manage blood pressure or cholesterol, lifestyle modifications, angioplasty, stenting, bypass surgery or other procedures depending on the condition."
+    },
+    {
+        "question": "Can heart disease be treated with medication?",
+        "answer": "Yes. Many heart conditions can be managed with prescribed medicines that help control blood pressure, cholesterol, heart rhythm or blood clot risk. Medication should only be taken as directed by a healthcare professional."
+    },
+    {
+        "question": "Can lifestyle changes improve heart health?",
+        "answer": "Yes. Regular suitable exercise, a balanced diet, avoiding tobacco, limiting excess salt and managing blood pressure and cholesterol can support heart health. Follow medical advice before beginning exercise if you have a heart condition."
+    },
+    {
+        "question": "When might heart surgery be required?",
+        "answer": "Heart surgery may be considered when a condition cannot be adequately managed through medication or less invasive procedures. The decision depends on the diagnosis, severity, test results and the patient's overall health."
+    },
+    {
+        "question": "Is cardiac rehabilitation helpful?",
+        "answer": "Cardiac rehabilitation is a medically supervised programme that may include exercise training, education and lifestyle guidance. It can help eligible patients recover and improve their cardiovascular health."
+    },
+
+    # PARKINSON'S DISEASE TREATMENT
+
+    {
+        "question": "How is Parkinson's disease treated?",
+        "answer": "Parkinson's disease has no established cure, but symptoms can be managed through prescribed medication, physiotherapy, occupational therapy, speech therapy and, for selected patients, surgical treatments."
+    },
+    {
+        "question": "What medicines are used for Parkinson's disease?",
+        "answer": "Levodopa combined with carbidopa is a commonly used treatment for Parkinson's disease. Other medicines may also be prescribed depending on symptoms and individual needs. Treatment should be managed by a neurologist."
+    },
+    {
+        "question": "Can physiotherapy help Parkinson's patients?",
+        "answer": "Yes. Physiotherapy can help people with Parkinson's disease work on balance, walking, flexibility, strength and mobility. The programme should be adapted to the individual's abilities and medical condition."
+    },
+    {
+        "question": "What is deep brain stimulation?",
+        "answer": "Deep brain stimulation is a surgical treatment in which electrodes are placed in specific brain areas to help manage certain Parkinson's symptoms. It is suitable only for selected patients after specialist evaluation."
+    },
+    {
+        "question": "Can exercise help manage Parkinson's symptoms?",
+        "answer": "Regular suitable physical activity may help maintain mobility, flexibility, balance and overall well-being in people with Parkinson's disease. Exercise should be adapted to individual needs, preferably with professional guidance."
+    },
+    {
+        "question": "How often should Parkinson's patients visit a neurologist?",
+        "answer": "Follow-up frequency depends on symptoms, treatment response and disease progression. Regular appointments with a neurologist help monitor symptoms and adjust treatment when necessary."
+    },
+
+
 ]
 
 print("Knowledge base loaded successfully!")
