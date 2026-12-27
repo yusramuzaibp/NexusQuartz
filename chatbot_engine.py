@@ -252,6 +252,127 @@ knowledge_base = [
         "question": "Can this chatbot recommend medicines?",
         "answer": "This chatbot does not prescribe medicines or provide personalised medication instructions. Consult a qualified healthcare professional for treatment recommendations."
     }
+
+    # ==========================================================
+    # ADDITIONAL HEALTHCARE KNOWLEDGE BASE
+    # ==========================================================
+
+    # ----------------------------------------------------------
+    # DIABETES
+    # ----------------------------------------------------------
+
+    {
+        "question": "What is the basic treatment for diabetes?",
+        "answer": "Diabetes treatment depends on its type and the person's health. It may include a balanced diet, regular physical activity, blood glucose monitoring and doctor-prescribed medication. Type 2 diabetes management may also include weight management. Consult a healthcare professional for an individual treatment plan."
+    },
+    {
+        "question": "Can diabetes be cured?",
+        "answer": "Type 1 diabetes currently has no established cure. Type 2 diabetes can sometimes go into remission, meaning blood glucose stays below the diabetes range without glucose-lowering medication, but it can return. Regular monitoring and medical guidance remain important."
+    },
+    {
+        "question": "When should a person with diabetes see a specialist?",
+        "answer": "Consult a doctor when diabetes is newly diagnosed, blood glucose remains outside the recommended range, or symptoms are worsening. An endocrinologist may help with complex diabetes management. Eye, kidney, foot or nerve problems also need appropriate specialist assessment."
+    },
+    {
+        "question": "What are the warning signs of diabetes?",
+        "answer": "Common warning signs include frequent urination, excessive thirst, increased hunger, unexplained weight loss, tiredness and blurred vision. Some people have no symptoms. A blood glucose test is needed for diagnosis."
+    },
+    {
+        "question": "How can diabetes be managed daily?",
+        "answer": "Daily diabetes management may include balanced meals, regular physical activity, taking prescribed medicines, monitoring blood glucose as advised, attending check-ups and caring for your feet. Follow the plan provided by your healthcare professional."
+    },
+    {
+        "question": "What happens if diabetes is left untreated?",
+        "answer": "Uncontrolled diabetes can damage the eyes, kidneys, nerves, heart and blood vessels. Early diagnosis, regular monitoring and appropriate treatment can reduce the risk of complications."
+    },
+    {
+        "question": "What lifestyle changes help control type 2 diabetes?",
+        "answer": "Helpful changes include eating balanced meals with fibre-rich foods, limiting sugary drinks, exercising regularly, maintaining a healthy weight, sleeping adequately and avoiding tobacco. Lifestyle changes support treatment but do not replace prescribed medication."
+    },
+
+    # ----------------------------------------------------------
+    # HEART DISEASE
+    # ----------------------------------------------------------
+
+    {
+        "question": "What is the basic treatment for heart disease?",
+        "answer": "Heart disease treatment depends on the specific condition and its severity. It may include heart-healthy eating, physical activity recommended by a doctor, stopping tobacco, prescribed medicines, medical procedures or surgery. A cardiologist can recommend the appropriate treatment."
+    },
+    {
+        "question": "Can heart disease be cured?",
+        "answer": "There is no single answer because heart disease includes many conditions. Some conditions can be treated very effectively, while others require lifelong management. Certain problems may be corrected with procedures or surgery, but not every type of heart disease is curable."
+    },
+    {
+        "question": "When should someone with heart disease see a specialist?",
+        "answer": "Consult a doctor for chest discomfort, unusual breathlessness, palpitations, dizziness, swelling in the legs or reduced ability to exercise. A cardiologist can assess suspected or diagnosed heart conditions. Severe or sudden symptoms require emergency medical attention."
+    },
+    {
+        "question": "What are the warning signs of heart disease?",
+        "answer": "Possible warning signs include chest pressure or discomfort, breathlessness, unusual fatigue, palpitations, dizziness and swelling in the legs. Some people have few symptoms. Sudden chest discomfort, severe breathlessness, cold sweating or fainting may indicate an emergency."
+    },
+    {
+        "question": "How can heart disease be managed daily?",
+        "answer": "Heart health can be supported through a balanced diet, suitable physical activity, avoiding tobacco, limiting excess salt, following prescribed treatment and attending regular check-ups. Exercise recommendations should be discussed with a doctor if heart disease is present."
+    },
+    {
+        "question": "What happens if heart disease is left untreated?",
+        "answer": "Depending on the condition, untreated heart disease can lead to worsening heart function, heart attack, stroke, abnormal heart rhythms or other serious complications. Medical assessment and appropriate treatment are important."
+    },
+    {
+        "question": "Which specialist treats heart disease?",
+        "answer": "A cardiologist specialises in diagnosing and treating heart conditions. Depending on the problem, a person may also need a cardiac surgeon or another specialist. A primary care doctor can help arrange the appropriate referral."
+    },
+
+    # ----------------------------------------------------------
+    # PARKINSON'S DISEASE
+    # ----------------------------------------------------------
+
+    {
+        "question": "What is the basic treatment for Parkinson's disease?",
+        "answer": "Parkinson's disease treatment focuses on managing symptoms and maintaining quality of life. It may include doctor-prescribed medicines, physiotherapy, regular suitable exercise, occupational therapy and speech therapy. Treatment should be planned by a neurologist."
+    },
+    {
+        "question": "Can Parkinson's disease be cured?",
+        "answer": "Currently, there is no established cure that stops or reverses Parkinson's disease. However, medicines, exercise and supportive therapies can help manage symptoms and improve daily functioning."
+    },
+    {
+        "question": "When should someone with Parkinson's disease see a specialist?",
+        "answer": "Consult a neurologist if you notice persistent tremors, stiffness, slowed movements, balance problems or changes in walking. A neurologist, particularly one specialising in movement disorders, can assess the symptoms and guide treatment."
+    },
+    {
+        "question": "What are the warning signs of Parkinson's disease?",
+        "answer": "Possible early signs include a resting hand tremor, muscle stiffness, slower movement, smaller handwriting, reduced arm swing, changes in walking and reduced facial expression. These symptoms can have other causes, so medical assessment is necessary."
+    },
+    {
+        "question": "How can Parkinson's disease be managed daily?",
+        "answer": "Daily management may include taking prescribed medicines on schedule, suitable exercise, physiotherapy, balanced nutrition, fall prevention and adequate sleep. Speech or occupational therapy may also help. Follow the neurologist's recommendations."
+    },
+    {
+        "question": "What happens if Parkinson's disease is left untreated?",
+        "answer": "Without appropriate management, Parkinson's symptoms may progressively affect movement, balance, speech and daily activities. Medical care and supportive therapies can help manage symptoms and reduce some complications."
+    },
+    {
+        "question": "Which specialist treats Parkinson's disease?",
+        "answer": "A neurologist treats Parkinson's disease. A movement disorder specialist is a neurologist with additional expertise in conditions affecting movement. Physiotherapists, speech therapists and occupational therapists may also support care."
+    },
+
+    # ----------------------------------------------------------
+    # GENERAL HEALTHCARE AND SAFETY
+    # ----------------------------------------------------------
+
+    {
+        "question": "Can the chatbot tell me which medicine to take?",
+        "answer": "No. This chatbot provides general healthcare education and cannot prescribe medicines or recommend personal dosages. A qualified healthcare professional should decide which medicine is appropriate."
+    },
+    {
+        "question": "Should I stop my medicines if I feel better?",
+        "answer": "Do not stop or change prescribed medication just because you feel better. Speak with your treating healthcare professional before making any changes."
+    },
+    {
+        "question": "When should I seek emergency medical help?",
+        "answer": "Seek emergency medical help for severe or sudden chest pain, serious breathing difficulty, fainting, sudden weakness on one side, difficulty speaking or other severe symptoms. Do not wait for a chatbot response."
+    }
+
 ]
 
 
