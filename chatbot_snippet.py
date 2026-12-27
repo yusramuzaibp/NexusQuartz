@@ -241,7 +241,7 @@ def bot_reply_ai(question, history=None, chat_messages=None):
     try:
 
         response = ollama.chat(
-            model=OLLAMA_MODEL,
+            model="qwen3:4b",
             messages=messages,
             think=False,
             options={
