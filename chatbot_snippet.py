@@ -68,6 +68,10 @@ CONVERSATION:
     or "According to rule 18".
 23. Do not include word counts or internal commentary.
 24. Always provide a complete, relevant final answer.
+25. Output only the final answer intended for the user.
+26. Never include internal analysis, planning, self-talk,
+    draft notes or commentary.
+27. Start directly with the answer.
 
 NEXUS QUARTZ is a preliminary prediction-support application,
 not a replacement for professional medical diagnosis.

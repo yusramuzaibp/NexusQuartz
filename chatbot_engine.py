@@ -11,7 +11,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # Healthcare Knowledge Base
 
 # Healthcare Knowledge Base
-knowledge_base = [
+knowledge_base =  [
 
     # ==========================================
     # DIABETES
@@ -251,7 +251,7 @@ knowledge_base = [
     {
         "question": "Can this chatbot recommend medicines?",
         "answer": "This chatbot does not prescribe medicines or provide personalised medication instructions. Consult a qualified healthcare professional for treatment recommendations."
-    }
+    },
 
     # ==========================================================
     # ADDITIONAL HEALTHCARE KNOWLEDGE BASE
